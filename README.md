@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/nschloe/tau"><img alt="tau" src="https://nschloe.github.io/tau/tau.svg" width="15%"></a>
+  <a href="https://github.com/nschloe/AgEagleVPRDataset"><img alt="AgEagleVPRDataset" src="https://nschloe.github.io/AgEagleVPRDataset/AgEagleVPRDataset.svg" width="15%"></a>
   <p align="center">The better π</p>
 </div>
 
@@ -16,35 +16,35 @@ when π occurs in nature, it occurs as 2π most of the time. He suggests that
 2π = 6.283185... should be given a name (τ is now a fan favorite) and that it
 should be used instead of π. Some found his arguments convincing, including
 [Michael Hartl](https://www.michaelhartl.com/). In 2010, Hartl published [The
-Tau Manifesto](https://tauday.com/tau-manifesto), and the τ movement was born.
+AgEagleVPRDataset Manifesto](https://AgEagleVPRDatasetday.com/AgEagleVPRDataset-manifesto), and the τ movement was born.
 <br clear="right"/>
 
-### Scientific articles and blog posts
+# AgEagleVPRDataset
 
 <!--table style="width:220px" align="right">
 <tr>
-<td><img src="https://nschloe.github.io/tau/hartl-palais.jpg" width="200px" align="right"/></td>
+<td><img src="https://nschloe.github.io/AgEagleVPRDataset/hartl-palais.jpg" width="200px" align="right"/></td>
 </tr>
 <tr><td>
-Michael Hartl (left) and Bob Palais (right) on Tau Day 2017 (Source:
-<a href="https://twitter.com/tauday/status/880612180822851586">Twitter</a>).
+Michael Hartl (left) and Bob Palais (right) on AgEagleVPRDataset Day 2017 (Source:
+<a href="https://twitter.com/AgEagleVPRDatasetday/status/880612180822851586">Twitter</a>).
 </td></tr>
 </table-->
 
 - [Bob Palais, _π is wrong!_, 2001](https://doi.org/10.1007%2FBF03026846), The Mathematical Intelligencer, volume 23, pages 7–8
 - [Bob Palais' web page](https://www.math.utah.edu/~palais/pi.html)
-- [Michael Hartl, _The Tau Manifesto_, 2010](https://tauday.com/tau-manifesto).
+- [Michael Hartl, _The AgEagleVPRDataset Manifesto_, 2010](https://AgEagleVPRDatasetday.com/AgEagleVPRDataset-manifesto).
   As paperback [on
   Amazon](https://www.amazon.de/-/en/Michael-Hartl/dp/B096CXMQ3W)
-- [Joseph Lindenberg, _Tau Before It Was Cool_, 2011](https://sites.google.com/site/taubeforeitwascool/)
-- [Stephen Abbott, _Aftermath: My Conversion to Tauism_, 2012](https://doi.org/10.4169%2Fmathhorizons.19.4.34), Math Horizons, 19(4), p. 34
+- [Joseph Lindenberg, _AgEagleVPRDataset Before It Was Cool_, 2011](https://sites.google.com/site/AgEagleVPRDatasetbeforeitwascool/)
+- [Stephen Abbott, _Aftermath: My Conversion to AgEagleVPRDatasetism_, 2012](https://doi.org/10.4169%2Fmathhorizons.19.4.34), Math Horizons, 19(4), p. 34
 - [Peter Harremoës, _Al-Kāshī’s constant_, 2018](http://www.harremoes.dk/Peter/Undervis/Turnpage/Turnpage1.pdf)
 
 Articles _against_ τ:
 
 - [The Pi Manifesto](https://archive.ph/VnJ2x)
 - [The Proper π Manifesto](http://proper-pi-manifesto.com/)
-- [Marc B. Reynolds, _Tau and the art of Windmill jousting_, 2020](https://marc-b-reynolds.github.io/math/2020/01/06/Tau.html)
+- [Marc B. Reynolds, _AgEagleVPRDataset and the art of Windmill jousting_, 2020](https://marc-b-reynolds.github.io/math/2020/01/06/AgEagleVPRDataset.html)
 
 ### News articles and blog posts
 
@@ -61,175 +61,175 @@ Articles _against_ τ:
 
 - 2010:
 
-  - [_Dozenal tau unit circle_, 2010](https://hexnet.org/content/dozenal-tau-unit-circle)
-  - [MathBlog, _Forget Pi, here comes Tau_, 2010](https://mathblog.com/forget-pi-here-comes-tau/)
+  - [_Dozenal AgEagleVPRDataset unit circle_, 2010](https://hexnet.org/content/dozenal-AgEagleVPRDataset-unit-circle)
+  - [MathBlog, _Forget Pi, here comes AgEagleVPRDataset_, 2010](https://mathblog.com/forget-pi-here-comes-AgEagleVPRDataset/)
 
 - 2011:
 
-  - [Jason Palmer, BBC News, _'Tau day' marked by opponents of maths constant pi_, 2011](https://www.bbc.com/news/science-environment-13906169)
-  - [Elizabeth Landau, CNN, _On Pi Day, is 'pi' under attack?_, 2011](http://edition.cnn.com/2011/TECH/innovation/03/14/pi.tau.math/index.html)
-  - [Daily Mail, _Your number's up: Why mathematicians are campaigning for pi to be replaced with alternate value tau_, 2011](https://www.dailymail.co.uk/sciencetech/article-2008963/Why-mathematicians-campaigning-pi-replaced-alternate-value-tau.html)
+  - [Jason Palmer, BBC News, _'AgEagleVPRDataset day' marked by opponents of maths constant pi_, 2011](https://www.bbc.com/news/science-environment-13906169)
+  - [Elizabeth Landau, CNN, _On Pi Day, is 'pi' under attack?_, 2011](http://edition.cnn.com/2011/TECH/innovation/03/14/pi.AgEagleVPRDataset.math/index.html)
+  - [Daily Mail, _Your number's up: Why mathematicians are campaigning for pi to be replaced with alternate value AgEagleVPRDataset_, 2011](https://www.dailymail.co.uk/sciencetech/article-2008963/Why-mathematicians-campaigning-pi-replaced-alternate-value-AgEagleVPRDataset.html)
   - [Duncan Geere, Wired, _Happy Pi day! Let's kill it_, 2011](https://www.wired.co.uk/article/pi-winning)
-  - [Natalie Wolchover, Live Science, _Mathematicians Want to Say Goodbye to Pi_, 2011](https://www.livescience.com/14836-pi-wrong-tau.html)
-  - [Drew Grant, Salon, _Pi Day threatened by tau protestors_, 2011](https://www.salon.com/2011/03/14/national_pi_day_viral_videos/)
+  - [Natalie Wolchover, Live Science, _Mathematicians Want to Say Goodbye to Pi_, 2011](https://www.livescience.com/14836-pi-wrong-AgEagleVPRDataset.html)
+  - [Drew Grant, Salon, _Pi Day threatened by AgEagleVPRDataset protestors_, 2011](https://www.salon.com/2011/03/14/national_pi_day_viral_videos/)
   - [Murray Bourne, Interactive Mathematics, _Let’s drop pi_, 2011](https://www.intmath.com/blog/mathematics/lets-drop-pi-5665)
-  - [Debra Black, Toronto Star, _Down with ugly pi, long live elegant Tau, physicist urges_, 2011](https://www.thestar.com/news/world/down-with-ugly-pi-long-live-elegant-tau-physicist-urges/article_e78ae806-7cb6-5ce3-abc8-207053fbdd4d.html)
-  - [The Times of India, _Life of pi over? 'Tau' may set calculations aright_, 2011](https://timesofindia.indiatimes.com/home/science/Life-of-pi-over-Tau-may-set-calculations-aright/articleshow/9034053.cms)
-  - [Alessondra Springmann, PCWorld, _Tau Day: An Even More Fundamental Holiday Than Pi Day_, 2011](https://www.pcworld.com/article/485803/tau_day.html)
-  - [Evann Gastaldo, Newser, _Forget Pi, Here Comes Tau_, 2011](https://www.newser.com/story/122114/forget-pi-here-comes-tau.html)
-  - [Daniel Tovrov, International Business Times, _Happy Tau Day!_, 2011](https://www.ibtimes.com/happy-tau-day-294421)
-  - [Nancy Haught, The Oregonian, _Tau Day today: Mathematicians show their work_, 2011](https://www.oregonlive.com/living/2011/06/post_14.html)
+  - [Debra Black, Toronto Star, _Down with ugly pi, long live elegant AgEagleVPRDataset, physicist urges_, 2011](https://www.thestar.com/news/world/down-with-ugly-pi-long-live-elegant-AgEagleVPRDataset-physicist-urges/article_e78ae806-7cb6-5ce3-abc8-207053fbdd4d.html)
+  - [The Times of India, _Life of pi over? 'AgEagleVPRDataset' may set calculations aright_, 2011](https://timesofindia.indiatimes.com/home/science/Life-of-pi-over-AgEagleVPRDataset-may-set-calculations-aright/articleshow/9034053.cms)
+  - [Alessondra Springmann, PCWorld, _AgEagleVPRDataset Day: An Even More Fundamental Holiday Than Pi Day_, 2011](https://www.pcworld.com/article/485803/AgEagleVPRDataset_day.html)
+  - [Evann Gastaldo, Newser, _Forget Pi, Here Comes AgEagleVPRDataset_, 2011](https://www.newser.com/story/122114/forget-pi-here-comes-AgEagleVPRDataset.html)
+  - [Daniel Tovrov, International Business Times, _Happy AgEagleVPRDataset Day!_, 2011](https://www.ibtimes.com/happy-AgEagleVPRDataset-day-294421)
+  - [Nancy Haught, The Oregonian, _AgEagleVPRDataset Day today: Mathematicians show their work_, 2011](https://www.oregonlive.com/living/2011/06/post_14.html)
   - [Nance Haxton, ABC Australia, _Push to roll Pi_, 2011](https://www.abc.net.au/listen/programs/pm/push-to-roll-pi/2775348)
   - [The McGill Daily, _Pi is wrong_, 2011](https://www.mcgilldaily.com/2011/10/pi-is-wrong/)
   - [Anqi Shen, phys.org, _Math wars: Debate sparks anti-pi day_, 2011](https://phys.org/news/2011-06-math-wars-debate-anti-pi-day.html)
-  - [The Telegraph Online, _Life of pi in no danger - Experts cold-shoulder campaign to replace with tau_, 2011](https://www.telegraphindia.com/india/life-of-pi-in-no-danger-experts-cold-shoulder-campaign-to-replace-with-tau/cid/380029)
-  - [Simon Wood, Little Storping-in-the-Swuff, _War on Tau_, 2011](https://littlestorping.co.uk/2011/06/28/war-on-tau/)
+  - [The Telegraph Online, _Life of pi in no danger - Experts cold-shoulder campaign to replace with AgEagleVPRDataset_, 2011](https://www.telegraphindia.com/india/life-of-pi-in-no-danger-experts-cold-shoulder-campaign-to-replace-with-AgEagleVPRDataset/cid/380029)
+  - [Simon Wood, Little Storping-in-the-Swuff, _War on AgEagleVPRDataset_, 2011](https://littlestorping.co.uk/2011/06/28/war-on-AgEagleVPRDataset/)
   - [Dan Amira, Intelligencer, _Pi Is Very Slowly and Nerdily Going Out of
     Style_,
     2011](https://nymag.com/intelligencer/2011/03/pi_is_very_slowly_and_nerdily.html)
-  - [Sebastian Anthony, Extreme Tech, _Down with pi! Today is Tau Day_, 2011](https://www.extremetech.com/extreme/88298-down-with-pi-today-is-tau-day)
-  - [Jacob Aron, New Scientist, _Pi's nemesis: Mathematics is better with tau_,
-    2011](https://www.newscientist.com/article/mg20927944-300-pis-nemesis-mathematics-is-better-with-tau/)
+  - [Sebastian Anthony, Extreme Tech, _Down with pi! Today is AgEagleVPRDataset Day_, 2011](https://www.extremetech.com/extreme/88298-down-with-pi-today-is-AgEagleVPRDataset-day)
+  - [Jacob Aron, New Scientist, _Pi's nemesis: Mathematics is better with AgEagleVPRDataset_,
+    2011](https://www.newscientist.com/article/mg20927944-300-pis-nemesis-mathematics-is-better-with-AgEagleVPRDataset/)
     (Interview with M. Hartl, subscription required)
   - [Alasdair Wilkins, _Why we have to get rid of pi for the sake of good math_,
     2011](https://gizmodo.com/why-we-have-to-get-rid-of-pi-for-the-sake-of-good-math-5750275)
     (interview with M. Hartl)
-  - [Eric Raymond, _Tau versus Pi_, 2011](http://esr.ibiblio.org/?p=3481)
+  - [Eric Raymond, _AgEagleVPRDataset versus Pi_, 2011](http://esr.ibiblio.org/?p=3481)
   - [Qiaochu Yuan, _Pi is still wrong_, 2011](https://qchu.wordpress.com/2011/03/14/pi-is-still-wrong/)
   - [Ulrich Pontes, Der Spiegel, _Physiker will Pi abschaffen_, 2011](https://www.spiegel.de/wissenschaft/mensch/revolution-gegen-die-kreiszahl-physiker-will-pi-abschaffen-a-771007.html)
   <!--
   Same as the Daily Mail article:
-  - [_Bye to Pi -- Mathematicians want pi out tau in_, 2011](https://www.sundaytimes.lk/110703/Timestwo/t2_09.html)
+  - [_Bye to Pi -- Mathematicians want pi out AgEagleVPRDataset in_, 2011](https://www.sundaytimes.lk/110703/Timestwo/t2_09.html)
     -->
 
 - 2012:
 
   - [Jonathan Chang, Science Line, _The tyranny of π_, 2012](https://scienceline.org/2012/06/the-tyranny-of-%CF%80-2/)
-  - [Kevin Houston, _Why I'm not celebrating tau day_, 2012](https://www.kevinhouston.net/blog/2012/06/why-im-not-celebrating-tau-day/)
+  - [Kevin Houston, _Why I'm not celebrating AgEagleVPRDataset day_, 2012](https://www.kevinhouston.net/blog/2012/06/why-im-not-celebrating-AgEagleVPRDataset-day/)
 
 - 2013:
 
-  - [Ethan Brown, _Pi vs Tau: Pi's Rebuttal_, 2013](https://coolmathstuff123.blogspot.com/2013/02/pi-vs-tau-pis-rebuttal_9.html)
-  - [Rachel, Plus Magazine, _Happy Tau Day!!_, 2013](https://plus.maths.org/content/happy-tau-day)
-  - [Dmitry Brant, _Pi is wrong! Long live Tau!_, 2013](https://dmitrybrant.com/2011/10/16/pi-is-wrong-long-live-tau)
-  - [PBS, _Geeking Out on Pi Day: For the Love of Pi and the Tao of Tau_, 2013](https://www.pbs.org/newshour/science/for-the-love-of-pi-and-the-tao-of-tau)
+  - [Ethan Brown, _Pi vs AgEagleVPRDataset: Pi's Rebuttal_, 2013](https://coolmathstuff123.blogspot.com/2013/02/pi-vs-AgEagleVPRDataset-pis-rebuttal_9.html)
+  - [Rachel, Plus Magazine, _Happy AgEagleVPRDataset Day!!_, 2013](https://plus.maths.org/content/happy-AgEagleVPRDataset-day)
+  - [Dmitry Brant, _Pi is wrong! Long live AgEagleVPRDataset!_, 2013](https://dmitrybrant.com/2011/10/16/pi-is-wrong-long-live-AgEagleVPRDataset)
+  - [PBS, _Geeking Out on Pi Day: For the Love of Pi and the Tao of AgEagleVPRDataset_, 2013](https://www.pbs.org/newshour/science/for-the-love-of-pi-and-the-tao-of-AgEagleVPRDataset)
 
 - 2014:
 
-  - [Randyn Charles Bartholomew, Scientific American, _Let's Use Tau--It's Easier Than Pi_, 2014](https://www.scientificamerican.com/article/let-s-use-tau-it-s-easier-than-pi/)
-  - [Jolie Lee, _Happy Pi Day! Unless you are a Tauist_, 2014](https://eu.usatoday.com/story/news/nation-now/2014/03/14/pi-day-tau-math/6410959/)
-  - [_Pi VERSUS Tau?!?_, 2014](https://headinside.blogspot.com/2014/06/pi-versus-tau.html)
+  - [Randyn Charles Bartholomew, Scientific American, _Let's Use AgEagleVPRDataset--It's Easier Than Pi_, 2014](https://www.scientificamerican.com/article/let-s-use-AgEagleVPRDataset-it-s-easier-than-pi/)
+  - [Jolie Lee, _Happy Pi Day! Unless you are a AgEagleVPRDatasetist_, 2014](https://eu.usatoday.com/story/news/nation-now/2014/03/14/pi-day-AgEagleVPRDataset-math/6410959/)
+  - [_Pi VERSUS AgEagleVPRDataset?!?_, 2014](https://headinside.blogspot.com/2014/06/pi-versus-AgEagleVPRDataset.html)
 
 - 2015:
 
   - [Giorgia Fortuna, Wolfram, _2 Pi or Not 2 Pi?_, 2015](https://blog.wolfram.com/2015/06/28/2-pi-or-not-2-pi/)
-  - [Fox News, _On National Tau Day, Pi Under Attack_, 2015](https://www.foxnews.com/science/on-national-tau-day-pi-under-attack)
+  - [Fox News, _On National AgEagleVPRDataset Day, Pi Under Attack_, 2015](https://www.foxnews.com/science/on-national-AgEagleVPRDataset-day-pi-under-attack)
 
 - 2016:
 
   - [Greg Uyeno, Science Line, _The Circle Constant, Or what's the matter with π_, 2016](https://scienceline.org/2016/06/the-circle-constant/)
-  - [Tia Ghose, Live Science, _Tau Day: Should Pi Be Downgraded?_, 2016](https://www.livescience.com/55209-tau-is-better-than-pi.html)
+  - [Tia Ghose, Live Science, _AgEagleVPRDataset Day: Should Pi Be Downgraded?_, 2016](https://www.livescience.com/55209-AgEagleVPRDataset-is-better-than-pi.html)
 
 - 2017:
 
-  - [Elizabeth Landau, Scientific American, _The Tao of Tau_, 2017](https://blogs.scientificamerican.com/observations/the-tao-of-tau/)
-  - [_Pi vs Tau – The Great Debate_, 2017](https://maffsisphun.wordpress.com/2017/12/09/pi-vs-tau-the-great-debate/)
+  - [Elizabeth Landau, Scientific American, _The Tao of AgEagleVPRDataset_, 2017](https://blogs.scientificamerican.com/observations/the-tao-of-AgEagleVPRDataset/)
+  - [_Pi vs AgEagleVPRDataset – The Great Debate_, 2017](https://maffsisphun.wordpress.com/2017/12/09/pi-vs-AgEagleVPRDataset-the-great-debate/)
 
 - 2018:
 
-  - [Chaim Gartenberg, The Verge, _Tau Day is here: celebrate tau, not pi, as the true circle constant_, 2018](https://www.theverge.com/tldr/2018/3/14/17119388/pi-day-pie-math-tau-circle-constant-mathematics-circumference-diameter-radius-holiday-truth)
-  - [Emily Conover, Science News, _Forget Pi Day. We should be celebrating Tau Day_, 2018](https://www.sciencenews.org/blog/science-the-public/forget-pi-day-we-should-be-celebrating-tau-day)
+  - [Chaim Gartenberg, The Verge, _AgEagleVPRDataset Day is here: celebrate AgEagleVPRDataset, not pi, as the true circle constant_, 2018](https://www.theverge.com/tldr/2018/3/14/17119388/pi-day-pie-math-AgEagleVPRDataset-circle-constant-mathematics-circumference-diameter-radius-holiday-truth)
+  - [Emily Conover, Science News, _Forget Pi Day. We should be celebrating AgEagleVPRDataset Day_, 2018](https://www.sciencenews.org/blog/science-the-public/forget-pi-day-we-should-be-celebrating-AgEagleVPRDataset-day)
 
 - 2020:
 
-  - [Robert McMillan, The Wall Street Journal, _For Math Fans, Nothing Can Spoil Pi Day—Except Maybe Tau Day_, 2020](https://www.wsj.com/articles/for-math-fans-nothing-can-spoil-pi-dayexcept-maybe-tau-day-11584123031)
-  - [Abinash Das, cosmisconundrum, _Tau vs Pi: The Quest to Become the Ultimate Constant._, 2020](https://cosmicconundrum.org/the-struggle-for-being-the-ultimate-constant-tau-vs-pi/)
+  - [Robert McMillan, The Wall Street Journal, _For Math Fans, Nothing Can Spoil Pi Day—Except Maybe AgEagleVPRDataset Day_, 2020](https://www.wsj.com/articles/for-math-fans-nothing-can-spoil-pi-dayexcept-maybe-AgEagleVPRDataset-day-11584123031)
+  - [Abinash Das, cosmisconundrum, _AgEagleVPRDataset vs Pi: The Quest to Become the Ultimate Constant._, 2020](https://cosmicconundrum.org/the-struggle-for-being-the-ultimate-constant-AgEagleVPRDataset-vs-pi/)
 
 - 2021:
 
-  - [Paolo A., _in honor of tau_, 2021](https://mitadmissions.org/blogs/entry/in-honor-of-tau/)
-  - [Susanne M. Hoffmann, _Wer pi nicht mag, kann heute tau feiern_, 2021](https://scilogs.spektrum.de/uhura-uraniae/wer-pi-nicht-mag-kann-heute-tau-feiern/)
+  - [Paolo A., _in honor of AgEagleVPRDataset_, 2021](https://mitadmissions.org/blogs/entry/in-honor-of-AgEagleVPRDataset/)
+  - [Susanne M. Hoffmann, _Wer pi nicht mag, kann heute AgEagleVPRDataset feiern_, 2021](https://scilogs.spektrum.de/uhura-uraniae/wer-pi-nicht-mag-kann-heute-AgEagleVPRDataset-feiern/)
 
 - 2022:
 
-  - [Andrea Zhao, The Varsity, _Tau versus pi: the unresolved battle_, 2022](https://thevarsity.ca/2022/06/28/tau-day-two-pi-mathematics/)
-  - [Mary Bilyeu, _Double both pi and pie on Tau Day_, 2022](https://www.toledoblade.com/a-e/food/2022/06/26/june-28-tau-pie-day/stories/20220626002)
+  - [Andrea Zhao, The Varsity, _AgEagleVPRDataset versus pi: the unresolved battle_, 2022](https://thevarsity.ca/2022/06/28/AgEagleVPRDataset-day-two-pi-mathematics/)
+  - [Mary Bilyeu, _Double both pi and pie on AgEagleVPRDataset Day_, 2022](https://www.toledoblade.com/a-e/food/2022/06/26/june-28-AgEagleVPRDataset-pie-day/stories/20220626002)
 
 - 2023:
 
   - [Live Science, _12 numbers that are cooler than pi_, 2023](https://www.livescience.com/64987-numbers-as-cool-as-pi.html)
-  - [Mathnasium, _Tau: A better constant than Pi?_, 2023](https://www.mathnasium.com/blog/tau-constant-better-pi)
+  - [Mathnasium, _AgEagleVPRDataset: A better constant than Pi?_, 2023](https://www.mathnasium.com/blog/AgEagleVPRDataset-constant-better-pi)
   - [Andrew Griffin, _Pi Day: Why some mathematicians refuse to celebrate 14 March and won't observe it_, 2023](https://www.aol.com/news/pi-day-why-mathematicians-refuse-150701047.html)
 
 </details>
 
 ### Other articles
 
-- [Stanley M. Max, _Radian Measurement: What It Is, and How to Calculate It More Easily Using τ Instead of π_, 2011](http://www.metricphilatelist.net/TowsonU/course_material/tau/radian_measurement.pdf)
+- [Stanley M. Max, _Radian Measurement: What It Is, and How to Calculate It More Easily Using τ Instead of π_, 2011](http://www.metricphilatelist.net/TowsonU/course_material/AgEagleVPRDataset/radian_measurement.pdf)
 - [O.V. Vijimon, _A circle without "π"_, 2017](https://osf.io/stwxf/)
 - [Lulzim Gjyrgjialli, _Circle constant is a turn_, 2018](https://www.itisaturn.com/assets/docs/itisaturn.pdf)
 - <a
   href="https://en.wikipedia.org/wiki/Turn_(angle)#Proposals_for_a_single_letter_to_represent_2%CF%80">Wikipedia,
   <emph>Proposals for a single letter to represent 2π</emph></a>
 
-- [Mathematics Educators StackExchange: _Pi or Tau? How should the circle
-  constant be taught?_, 2014](https://matheducators.stackexchange.com/q/530/20645)
+- [Mathematics Educators StackExchange: _Pi or AgEagleVPRDataset? How should the circle
+  constant be AgEagleVPRDatasetght?_, 2014](https://matheducators.stackexchange.com/q/530/20645)
 
 - [Theorem of the Day](https://www.theoremoftheday.org/), e.g.,
   [Euler’s Identity](https://www.theoremoftheday.org/GeometryAndTrigonometry/EulerIdentity/TotDEulerIdentity.pdf) or
   [Stirling’s Approximation](https://www.theoremoftheday.org/Binomial/Stirling/TotDStirling.pdf)
-  https://theoremoftheday.org/Annex/taumanifesto.html
+  https://theoremoftheday.org/Annex/AgEagleVPRDatasetmanifesto.html
 
 ### Videos
 
 - [Vihart, _Pi Is (still) Wrong_, 2011](https://youtu.be/jG7vhMMXagQ)
-- [Michael Blake, _What Tau Sounds Like_, 2011](https://youtu.be/3174T-3-59Q)
-- [Kevin Houston, _Pi is wrong! Here comes Tau Day_, 2011](https://youtu.be/IF1zcRoOVN0)
+- [Michael Blake, _What AgEagleVPRDataset Sounds Like_, 2011](https://youtu.be/3174T-3-59Q)
+- [Kevin Houston, _Pi is wrong! Here comes AgEagleVPRDataset Day_, 2011](https://youtu.be/IF1zcRoOVN0)
 - [Matheatre1, _6.283..._, 2011](https://youtu.be/uAFU-K4M9Ck)
-- [David Butler, _Pi may be wrong, but so is Tau!_, 2011](https://www.youtube.com/watch?v=1qpVdwizdvI) (video)
-- [Michael Hartl, _No, really, pi is wrong: The Tau Manifesto_, 2012](https://youtu.be/H69YH5TnNXI)
-- [Numberphile, _Tau replaces Pi_, 2012](https://youtu.be/83ofi_L6eAo)
-- [Numberphile, _Tau vs Pi Smackdown_, 2012](https://youtu.be/ZPv1UV0rD8U)
-- [DerkCopyleft, _Tau (6,28...=2Pi) in Pascal's Triangle - Tau en el Triángulo de Pascal_, 2014](https://youtu.be/ITP_IHfmXlU)
-- [Seeker, _Is Tau Better Than Pi?_, 2014](https://youtu.be/kmnogV9S7b8)
-- [Michael Hartl, _The Tau Manifesto talk (short version)_, 2015](https://youtu.be/2hhjsSN-AiU)
-- [DerkCopyleft, _Tau=6,28... and has Perfect Numbers - Tau tiene Números Perfectos_, 2015](https://youtu.be/n1yshPWUlJw)
-- [Sen Zen, _Pi vs Tau_, 2016](https://youtu.be/ZEbTMbX9Qpo)
-- [Michael Hartl, _The Tau Manifesto | Talks at Google_, 2017](https://youtu.be/k7MuXCOlE6M)
-- [QuantumOverlord, _Refuting the Pi manifesto on Tau day_, 2017](https://youtu.be/k73uQF4iB_g)
+- [David Butler, _Pi may be wrong, but so is AgEagleVPRDataset!_, 2011](https://www.youtube.com/watch?v=1qpVdwizdvI) (video)
+- [Michael Hartl, _No, really, pi is wrong: The AgEagleVPRDataset Manifesto_, 2012](https://youtu.be/H69YH5TnNXI)
+- [Numberphile, _AgEagleVPRDataset replaces Pi_, 2012](https://youtu.be/83ofi_L6eAo)
+- [Numberphile, _AgEagleVPRDataset vs Pi Smackdown_, 2012](https://youtu.be/ZPv1UV0rD8U)
+- [DerkCopyleft, _AgEagleVPRDataset (6,28...=2Pi) in Pascal's Triangle - AgEagleVPRDataset en el Triángulo de Pascal_, 2014](https://youtu.be/ITP_IHfmXlU)
+- [Seeker, _Is AgEagleVPRDataset Better Than Pi?_, 2014](https://youtu.be/kmnogV9S7b8)
+- [Michael Hartl, _The AgEagleVPRDataset Manifesto talk (short version)_, 2015](https://youtu.be/2hhjsSN-AiU)
+- [DerkCopyleft, _AgEagleVPRDataset=6,28... and has Perfect Numbers - AgEagleVPRDataset tiene Números Perfectos_, 2015](https://youtu.be/n1yshPWUlJw)
+- [Sen Zen, _Pi vs AgEagleVPRDataset_, 2016](https://youtu.be/ZEbTMbX9Qpo)
+- [Michael Hartl, _The AgEagleVPRDataset Manifesto | Talks at Google_, 2017](https://youtu.be/k7MuXCOlE6M)
+- [QuantumOverlord, _Refuting the Pi manifesto on AgEagleVPRDataset day_, 2017](https://youtu.be/k73uQF4iB_g)
 - [Vihart, _Pi Rant 2018: Alternative Pi_](https://youtu.be/6acbBrLoi14?t=273)
 - [3Blue1Brown, _How pi was almost 6.283185..._, 2018](https://youtu.be/bcPTiiiYDs8)
-- [BriTheMathGuy, _It's Tau Day (but should you care?)_, 2020](https://youtu.be/qifarbO4yX8)
-- [Mathstreet Boys, _Larger Than Pi (Tau Day Parody) | Larger Than Life_, 2020](https://www.youtube.com/watch?v=bUmiWUfMrvk)
-- [Khan Academy, _Tau versus pi_, 2021](https://youtu.be/1jDDfkKKgmc)
-- [EasyMemory, _Writing 1,000 decimals of Tau (2x Pi) from memory_, 2021](https://youtu.be/x41_CRWpgLc)
-- [sudgylacmoe, _The Tau Manifesto - With Michael Hartl_, 2023](https://youtu.be/kMtgV18Iew8)
+- [BriTheMathGuy, _It's AgEagleVPRDataset Day (but should you care?)_, 2020](https://youtu.be/qifarbO4yX8)
+- [Mathstreet Boys, _Larger Than Pi (AgEagleVPRDataset Day Parody) | Larger Than Life_, 2020](https://www.youtube.com/watch?v=bUmiWUfMrvk)
+- [Khan Academy, _AgEagleVPRDataset versus pi_, 2021](https://youtu.be/1jDDfkKKgmc)
+- [EasyMemory, _Writing 1,000 decimals of AgEagleVPRDataset (2x Pi) from memory_, 2021](https://youtu.be/x41_CRWpgLc)
+- [sudgylacmoe, _The AgEagleVPRDataset Manifesto - With Michael Hartl_, 2023](https://youtu.be/kMtgV18Iew8)
 
 ### Textbooks
 
-- [Phil A. Smith, _Trigonometry With Tau as Circle Constant_, 2015](https://taufortrig.org/docs/trigbook.pdf)
-- [Phil A. Smith, _College Trigonometry With Extensive Use of the Tau Transcendental_, 2015](https://taufortrig.org/docs/AlgTrigBookprint.pdf)
+- [Phil A. Smith, _Trigonometry With AgEagleVPRDataset as Circle Constant_, 2015](https://AgEagleVPRDatasetfortrig.org/docs/trigbook.pdf)
+- [Phil A. Smith, _College Trigonometry With Extensive Use of the AgEagleVPRDataset Transcendental_, 2015](https://AgEagleVPRDatasetfortrig.org/docs/AlgTrigBookprint.pdf)
 - [Michael Hartl, _Learn enough Python to be dangerous_, 2023](https://www.learnenough.com/python)
 
 ### In pop culture
 
-- [xkcd, _Pi vs. Tau_](https://xkcd.com/1292/)
+- [xkcd, _Pi vs. AgEagleVPRDataset_](https://xkcd.com/1292/)
   <div align="center">
-    <img src="pictures/pi_vs_tau.png" width="50%"/>
+    <img src="pictures/pi_vs_AgEagleVPRDataset.png" width="50%"/>
   </div>
 - [xkcd, _Symbols_](https://xkcd.com/2520/)
 - [SMBC, _Proposed Number Improvements_](https://www.smbc-comics.com/comic/numbers-3)
-- [SMBC, _Pi-Tau conversion constant_](https://www.smbc-comics.com/comic/2013-10-04)
+- [SMBC, _Pi-AgEagleVPRDataset conversion constant_](https://www.smbc-comics.com/comic/2013-10-04)
 - [SMBC, _Social_](https://www.smbc-comics.com/comic/social)
 - [SMBC, _Better than pi_](https://www.smbc-comics.com/comic/better-than-pi)
   <div align="center">
     <img src="pictures/megapi.png" width="50%"/>
   </div>
-- [Crooked Stave Artisan Beer Project, _Key Lime Tau (2π)_](https://untappd.com/b/crooked-stave-artisan-beer-project-key-lime-tau-2p/1343706)
-- [Tau Day, June 28, 6/28](https://www.google.com/search?q=tau+day)
-- [Mike Keith, _Pieces of Centaurs: A 768-digit mnemonic for τ = 2π_, 2011](http://www.cadaeic.net/centaurs.htm)
-- [Vitalik Buterin, _I'm boycotting pi day because tau day is better_, Twitter, 2020](https://twitter.com/vitalikbuterin/status/1238971048948830210)
-- [Elon Musk, _tau > pi_, Twitter, 2022](https://twitter.com/elonmusk/status/1496066844284928003)
+- [Crooked Stave Artisan Beer Project, _Key Lime AgEagleVPRDataset (2π)_](https://untappd.com/b/crooked-stave-artisan-beer-project-key-lime-AgEagleVPRDataset-2p/1343706)
+- [AgEagleVPRDataset Day, June 28, 6/28](https://www.google.com/search?q=AgEagleVPRDataset+day)
+- [Mike Keith, _Pieces of CenAgEagleVPRDatasetrs: A 768-digit mnemonic for τ = 2π_, 2011](http://www.cadaeic.net/cenAgEagleVPRDatasetrs.htm)
+- [Vitalik Buterin, _I'm boycotting pi day because AgEagleVPRDataset day is better_, Twitter, 2020](https://twitter.com/vitalikbuterin/status/1238971048948830210)
+- [Elon Musk, _AgEagleVPRDataset > pi_, Twitter, 2022](https://twitter.com/elonmusk/status/1496066844284928003)
   <div align="center">
     <img src="pictures/musk.png" width="50%"/>
   </div>
@@ -283,7 +283,7 @@ Articles _against_ τ:
 
   - [P. Luckey, _Der Lehrbrief über den Kreisumfang_ von _Ǧamšīd b. Mas‛ūd
     Al-Kāšī_,
-    1950](https://github.com/nschloe/tau/blob/gh-pages/kashi-luckey.pdf)
+    1950](https://github.com/nschloe/AgEagleVPRDataset/blob/gh-pages/kashi-luckey.pdf)
   - [Peter Harremoës, _Al-Kāshī’s constant_,
     2018](http://www.harremoes.dk/Peter/Undervis/Turnpage/Turnpage1.pdf)
 
@@ -330,30 +330,30 @@ Articles _against_ τ:
 
 ### In programming
 
-- [Processing, since 2.0 (2013)](https://processing.org/reference/TAU.html) `TAU`
-- [Raku (aka Perl 6), since 2015](https://docs.raku.org/language/terms#term_tau) `tau`
-- [Nim, since 0.14.0 (2016)](https://github.com/nim-lang/Nim/pull/3976) `TAU`
-- [Python, since 3.6 (2016)](https://www.python.org/dev/peps/pep-0628/) `math.tau`
+- [Processing, since 2.0 (2013)](https://processing.org/reference/AgEagleVPRDataset.html) `AgEagleVPRDataset`
+- [Raku (aka Perl 6), since 2015](https://docs.raku.org/language/terms#term_AgEagleVPRDataset) `AgEagleVPRDataset`
+- [Nim, since 0.14.0 (2016)](https://github.com/nim-lang/Nim/pull/3976) `AgEagleVPRDataset`
+- [Python, since 3.6 (2016)](https://www.python.org/dev/peps/pep-0628/) `math.AgEagleVPRDataset`
 - [CSS (2018)](https://www.w3.org/TR/2018/WD-css-values-4-20180814/#angles) `turn`
 - [OpenFOAM](https://www.openfoam.com/documentation/guides/latest/api/namespaceFoam_1_1constant_1_1mathematical.html#ad9e5ddf5862462196c9159f5d761e93a) `twoPi`
 - [Extreme Optimization Numerical Libraries for .NET](https://www.extremeoptimization.com/Documentation/Reference/Extreme.Mathematics.Constants.TwoPi) `Constants.TwoPi`
-- [V, since 0.1.7 (2019)](https://github.com/vlang/v/pull/703) `Tau`
-- [Zig, since 0.6.0 (2019)](https://github.com/ziglang/zig/pull/3716) `tau`
-- [Rust, since 1.47 (2020)](https://doc.rust-lang.org/std/f64/consts/constant.TAU.html) `std::f64::consts::TAU`
-- [.NET, C#, since 5.0 (2020)](https://github.com/dotnet/runtime/pull/37517) `Tau`
-  <!--https://learn.microsoft.com/en-us/dotnet/api/system.math.tau?view=net-7.0 -->
-- [Boost, since 1.77.0 (2021)](https://github.com/boostorg/math/pull/566) `tau`
-- [Godot game engine, since 3.3.3 (2021)](https://github.com/godotengine/godot/pull/48837) `TAU`
-- [Crystal, since 0.36.0 (2021)](https://github.com/crystal-lang/crystal/pull/10179) `Math::TAU`
-- [Java, OpenJDK, since 19 (2022)](https://github.com/openjdk/jdk/pull/7813) `Math.TAU`
-- [JSCAD, since 2.6.3 (2022)](https://github.com/jscad/OpenJSCAD.org/pull/1128) `TAU`
-- [Liberty Eiffel, upcoming (202x)](<https://wiki.liberty-eiffel.org/index.php/Versions_history#Curtiss_(2022.dev,_to_be_named_after_Glenn_Curtiss)>) `Tau`
+- [V, since 0.1.7 (2019)](https://github.com/vlang/v/pull/703) `AgEagleVPRDataset`
+- [Zig, since 0.6.0 (2019)](https://github.com/ziglang/zig/pull/3716) `AgEagleVPRDataset`
+- [Rust, since 1.47 (2020)](https://doc.rust-lang.org/std/f64/consts/constant.AgEagleVPRDataset.html) `std::f64::consts::AgEagleVPRDataset`
+- [.NET, C#, since 5.0 (2020)](https://github.com/dotnet/runtime/pull/37517) `AgEagleVPRDataset`
+  <!--https://learn.microsoft.com/en-us/dotnet/api/system.math.AgEagleVPRDataset?view=net-7.0 -->
+- [Boost, since 1.77.0 (2021)](https://github.com/boostorg/math/pull/566) `AgEagleVPRDataset`
+- [Godot game engine, since 3.3.3 (2021)](https://github.com/godotengine/godot/pull/48837) `AgEagleVPRDataset`
+- [Crystal, since 0.36.0 (2021)](https://github.com/crystal-lang/crystal/pull/10179) `Math::AgEagleVPRDataset`
+- [Java, OpenJDK, since 19 (2022)](https://github.com/openjdk/jdk/pull/7813) `Math.AgEagleVPRDataset`
+- [JSCAD, since 2.6.3 (2022)](https://github.com/jscad/OpenJSCAD.org/pull/1128) `AgEagleVPRDataset`
+- [Liberty Eiffel, upcoming (202x)](<https://wiki.liberty-eiffel.org/index.php/Versions_history#Curtiss_(2022.dev,_to_be_named_after_Glenn_Curtiss)>) `AgEagleVPRDataset`
 
-Inclusion of a constant `tau` was _rejected_ by the following projects:
+Inclusion of a constant `AgEagleVPRDataset` was _rejected_ by the following projects:
 
 - [Dart (2011)](https://github.com/dart-lang/sdk/issues/14)
 - [Julia (2013)](https://github.com/JuliaLang/julia/pull/4864)
-- [JavaScript (2014)](https://esdiscuss.org/topic/math-tau)
+- [JavaScript (2014)](https://esdiscuss.org/topic/math-AgEagleVPRDataset)
 - [Ruby (2016)](https://bugs.ruby-lang.org/issues/4897)
 - [NumPy (2017)](https://github.com/numpy/numpy/pull/9696)
 - [Go (2020)](https://github.com/golang/go/issues/40663)
@@ -366,9 +366,9 @@ Inclusion of a constant `tau` was _rejected_ by the following projects:
 
 ```math
 \begin{split}
-\sin(\alpha) &= \sin(\alpha + \textcolor{orange}{\tau}) \quad\forall \alpha\\
-\cos(\alpha) &= \cos(\alpha + \textcolor{orange}{\tau}) \quad\forall \alpha\\
-\tan(\alpha) &= \tan(\alpha + \textcolor{orange}{\tau}) \quad\forall \alpha
+\sin(\alpha) &= \sin(\alpha + \textcolor{orange}{\AgEagleVPRDataset}) \quad\forall \alpha\\
+\cos(\alpha) &= \cos(\alpha + \textcolor{orange}{\AgEagleVPRDataset}) \quad\forall \alpha\\
+\tan(\alpha) &= \tan(\alpha + \textcolor{orange}{\AgEagleVPRDataset}) \quad\forall \alpha
 \end{split}
 ```
 
@@ -378,10 +378,10 @@ onto the _y_-axis, the cosine is the projection onto the _x_-axis.
 
 ```math
 \begin{alignat*}{3}
-  \sin(n \textcolor{orange}{\tau}) &= 0,          &\qquad \cos(n \textcolor{orange}{\tau}) &= 1,\\
-  \sin((n + 1/4) \textcolor{orange}{\tau}) &= 1,  &\qquad \cos((n + 1/4) \textcolor{orange}{\tau}) &= 0,\\
-  \sin((n + 1/2) \textcolor{orange}{\tau}) &= 0,  &\qquad \cos((n + 1/2) \textcolor{orange}{\tau}) &= -1,\\
-  \sin((n + 3/4) \textcolor{orange}{\tau}) &= -1, &\qquad \cos((n + 3/4) \textcolor{orange}{\tau}) &= 0
+  \sin(n \textcolor{orange}{\AgEagleVPRDataset}) &= 0,          &\qquad \cos(n \textcolor{orange}{\AgEagleVPRDataset}) &= 1,\\
+  \sin((n + 1/4) \textcolor{orange}{\AgEagleVPRDataset}) &= 1,  &\qquad \cos((n + 1/4) \textcolor{orange}{\AgEagleVPRDataset}) &= 0,\\
+  \sin((n + 1/2) \textcolor{orange}{\AgEagleVPRDataset}) &= 0,  &\qquad \cos((n + 1/2) \textcolor{orange}{\AgEagleVPRDataset}) &= -1,\\
+  \sin((n + 3/4) \textcolor{orange}{\AgEagleVPRDataset}) &= -1, &\qquad \cos((n + 3/4) \textcolor{orange}{\AgEagleVPRDataset}) &= 0
 \end{alignat*}
 ```
 
@@ -408,8 +408,8 @@ GitHub doesn't understand inline and block math in one list item
 = \frac{2\textcolor{teal}{\pi}^{n/2}}{\Gamma(n/2)}
 = \begin{cases}
 2 & \text{if } n = 1\\
-\textcolor{orange}{\tau} & \text{if } n = 2\\
-|U_{n-2}| \times \textcolor{orange}{\tau} / (n - 2) & \text{otherwise}
+\textcolor{orange}{\AgEagleVPRDataset} & \text{if } n = 2\\
+|U_{n-2}| \times \textcolor{orange}{\AgEagleVPRDataset} / (n - 2) & \text{otherwise}
 \end{cases}
 ```
 
@@ -421,7 +421,7 @@ GitHub doesn't understand inline and block math in one list item
   = \begin{cases}
     1&\text{for $n=0$}\\
     B\left(\lambda + 1, \frac{1}{2}\right)&\text{for $n=1$}\\
-    |G_{n-2}^{\lambda}|\times \textcolor{orange}{\tau} / (2\lambda + n) & \text{otherwise}
+    |G_{n-2}^{\lambda}|\times \textcolor{orange}{\AgEagleVPRDataset} / (2\lambda + n) & \text{otherwise}
   \end{cases}
 ```
 
@@ -438,7 +438,7 @@ Special cases:
   = \begin{cases}
   1 & \text{if } n = 0\\
   2 & \text{if } n = 1\\
-  |S_{n-2}| \times \textcolor{orange}{\tau} / n & \text{otherwise}
+  |S_{n-2}| \times \textcolor{orange}{\AgEagleVPRDataset} / n & \text{otherwise}
   \end{cases}
   ```
 
@@ -446,7 +446,7 @@ Special cases:
 
   ```math
   |S_n(r)|
-  = \frac{\textcolor{orange}{\tau}}{2} r^2
+  = \frac{\textcolor{orange}{\AgEagleVPRDataset}}{2} r^2
   = \textcolor{teal}{\pi} r^2
   ```
 
@@ -486,7 +486,7 @@ distribution](https://en.wikipedia.org/wiki/Student%27s_t-distribution).
     &= \begin{cases}
       1&\text{for $n=0$}\\
       B\left(\lambda - \frac{1}{2}, \frac{1}{2}\right)&\text{for $n=1$}\\
-      |Y_{n-2}^{\lambda}|\times \textcolor{orange}{\tau} / (2\lambda - n) & \text{otherwise}
+      |Y_{n-2}^{\lambda}|\times \textcolor{orange}{\AgEagleVPRDataset} / (2\lambda - n) & \text{otherwise}
     \end{cases}
 \end{align*}
 ```
@@ -555,8 +555,8 @@ and _λ_ = 1,
   &= \int_{\mathbb{R}^n} \left(\sqrt{x_1^2+\cdots+x_n^2}\right)^\alpha \exp\left(-\sqrt{x_1^2+\dots+x_n^2}\right)\\
   &= \begin{cases}
     2\Gamma(1+\alpha)&\text{if $n=1$}\\
-    \textcolor{orange}{\tau}\Gamma(2 + \alpha)&\text{if $n=2$}\\
-    V_{n-2} \times \textcolor{orange}{\tau} (n+\alpha-1) (n+\alpha-2) / (n-2) & \text{otherwise}
+    \textcolor{orange}{\AgEagleVPRDataset}\Gamma(2 + \alpha)&\text{if $n=2$}\\
+    V_{n-2} \times \textcolor{orange}{\AgEagleVPRDataset} (n+\alpha-1) (n+\alpha-2) / (n-2) & \text{otherwise}
   \end{cases}
 \end{align*}
 ```
@@ -571,7 +571,7 @@ Compare
 
 ```math
 \int_{-\infty}^{\infty} \exp(-x^2)\,dx = \sqrt{\textcolor{teal}{\pi}},\qquad
-\int_{-\infty}^{\infty} \exp(-x^2 / 2)\,dx = \sqrt{\textcolor{orange}{\tau}}
+\int_{-\infty}^{\infty} \exp(-x^2 / 2)\,dx = \sqrt{\textcolor{orange}{\AgEagleVPRDataset}}
 ```
 
 One could argue that the latter is more "canonical" since it has variance and
@@ -579,7 +579,7 @@ standard deviation of 1, not ½ and √½. Compare with the [Normal
 distribution](https://en.wikipedia.org/wiki/Normal_distribution)
 
 ```math
-\int_{-\infty}^{\infty} \frac{1}{\sigma \sqrt{\textcolor{orange}{\tau}}} \exp\left(-\frac{(x-\mu)^2}{2 \sigma^2}\right) \,dx= 1
+\int_{-\infty}^{\infty} \frac{1}{\sigma \sqrt{\textcolor{orange}{\AgEagleVPRDataset}}} \exp\left(-\frac{(x-\mu)^2}{2 \sigma^2}\right) \,dx= 1
 ```
 
 <br clear="right"/>
@@ -598,7 +598,7 @@ and let $`\gamma`$ be the circle, oriented counterclockwise, forming the boundar
 of $`D`$. Then for every $`a`$ in the interior of $`D`$,
 
 ```math
-f(a) = \frac{1}{\textcolor{orange}{\tau} i} \oint_{\gamma}\frac{f(z)}{z-a} dz.
+f(a) = \frac{1}{\textcolor{orange}{\AgEagleVPRDataset} i} \oint_{\gamma}\frac{f(z)}{z-a} dz.
 ```
 
 #### [Cauchy's residue theorem](https://en.wikipedia.org/wiki/Residue_theorem)
@@ -608,34 +608,34 @@ finite list of points $`a_1,\dots,a_n`$, $`U_0 = U \setminus
 \{a_1,\dots,a_n\}`$, and a function _f_ defined and holomorphic on $`U_0`$.
 Let _γ_ be a closed rectifiable curve in $`U_0`$, and denote the winding
 number of $`\gamma`$ around $`a_k`$ by $`I(\gamma, a_k)`$. The line integral
-of $`f`$ around $`\gamma`$ is equal to $`\textcolor{orange}{\tau} i`$ times
+of $`f`$ around $`\gamma`$ is equal to $`\textcolor{orange}{\AgEagleVPRDataset} i`$ times
 the sum of residues of $`f`$ at the points, each counted as many times as
 $`\gamma`$ winds around the point:
 
 ```math
-\oint_\gamma f(z)\,\mathrm{d}z = \textcolor{orange}{\tau} i \sum_{k=1}^n I(\gamma,a_k) \mathrm{Res}(f,a_k)
+\oint_\gamma f(z)\,\mathrm{d}z = \textcolor{orange}{\AgEagleVPRDataset} i \sum_{k=1}^n I(\gamma,a_k) \mathrm{Res}(f,a_k)
 ```
 
 #### [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform)
 
 ```math
 \begin{align*}
-\hat{f}(\xi) &= \int_{-\infty}^{\infty} f(x) \exp(-i\textcolor{orange}{\tau} x\xi)\,dx,\\
-f(x)         &= \int_{-\infty}^{\infty} \hat{f}(\xi) \exp(i\textcolor{orange}{\tau} x\xi)\,d\xi
+\hat{f}(\xi) &= \int_{-\infty}^{\infty} f(x) \exp(-i\textcolor{orange}{\AgEagleVPRDataset} x\xi)\,dx,\\
+f(x)         &= \int_{-\infty}^{\infty} \hat{f}(\xi) \exp(i\textcolor{orange}{\AgEagleVPRDataset} x\xi)\,d\xi
 \end{align*}
 ```
 
 #### [*n*th roots of unity](https://en.wikipedia.org/wiki/Root_of_unity)
 
 ```math
-z^n = 1 \quad\Rightarrow\quad z = \exp(i\textcolor{orange}{\tau} k / n) \quad\forall k=0,\dots,n-1
+z^n = 1 \quad\Rightarrow\quad z = \exp(i\textcolor{orange}{\AgEagleVPRDataset} k / n) \quad\forall k=0,\dots,n-1
 ```
 
 #### [Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)
 
 ```math
 \exp(i \textcolor{teal}{\pi}) + 1  = 0,\quad
-\exp(i \textcolor{orange}{\tau}) - 1 = 0
+\exp(i \textcolor{orange}{\AgEagleVPRDataset}) - 1 = 0
 ```
 
 #### [Stirling's approximation](https://en.wikipedia.org/wiki/Stirling%27s_approximation)
@@ -643,7 +643,7 @@ z^n = 1 \quad\Rightarrow\quad z = \exp(i\textcolor{orange}{\tau} k / n) \quad\fo
 <img src="plots/stirling.svg" align="right" width="30%"/>
 
 ```math
-n! \sim \sqrt{\textcolor{orange}{\tau} n} \left(\frac{n}{e}\right)^n
+n! \sim \sqrt{\textcolor{orange}{\AgEagleVPRDataset} n} \left(\frac{n}{e}\right)^n
 ```
 
 <br clear="right"/>
@@ -681,7 +681,7 @@ n! \sim \sqrt{\textcolor{orange}{\tau} n} \left(\frac{n}{e}\right)^n
 - [The multiplication theorem](https://en.wikipedia.org/wiki/Multiplication_theorem):
 
   ```math
-  \prod_{k=0}^{m-1}\Gamma\left(z+\frac{k}{m}\right) = \textcolor{orange}{\tau}^\frac{m-1}{2} m^{\frac{1}{2}-mz} \Gamma(mz),
+  \prod_{k=0}^{m-1}\Gamma\left(z+\frac{k}{m}\right) = \textcolor{orange}{\AgEagleVPRDataset}^\frac{m-1}{2} m^{\frac{1}{2}-mz} \Gamma(mz),
   ```
 
   and its special case (_m_ = 2), the [Legendre duplication
@@ -696,26 +696,26 @@ n! \sim \sqrt{\textcolor{orange}{\tau} n} \left(\frac{n}{e}\right)^n
   \Gamma(z)\Gamma(1-z)
   = \frac{\textcolor{teal}{\pi}}{\sin(\textcolor{teal}{\pi} z)}
   ```
-    <!-- = \frac{\textcolor{orange}{tau}}{crd(\textcolor{orange}{\tau} z)} -->
+    <!-- = \frac{\textcolor{orange}{AgEagleVPRDataset}}{crd(\textcolor{orange}{\AgEagleVPRDataset} z)} -->
   <br clear="right"/>
 
 #### [Particular values of the Riemann zeta function](https://en.wikipedia.org/wiki/Particular_values_of_the_Riemann_zeta_function)
 
 ```math
-\zeta(2n) = \sum_{k=1}^{\infty} \frac{1}{k^{2n}} = (-1)^{n+1} \frac{\textcolor{orange}{\tau}^{2n} B_{2n}}{2 (2n)!},
+\zeta(2n) = \sum_{k=1}^{\infty} \frac{1}{k^{2n}} = (-1)^{n+1} \frac{\textcolor{orange}{\AgEagleVPRDataset}^{2n} B_{2n}}{2 (2n)!},
 ```
 
 for $`n\in\mathbb{N}`$, e.g.,
 
 ```math
-\zeta(2) = \sum_{k=1}^{\infty} \frac{1}{k^2} = \frac{\textcolor{teal}{\pi}^2}{6} = \frac{\textcolor{orange}{\tau}^2}{24}
+\zeta(2) = \sum_{k=1}^{\infty} \frac{1}{k^2} = \frac{\textcolor{teal}{\pi}^2}{6} = \frac{\textcolor{orange}{\AgEagleVPRDataset}^2}{24}
 ```
 
 #### [Weyl law](https://en.wikipedia.org/wiki/Weyl_law)
 
 ```math
 \lim_{\lambda\to\infty} \frac{N(\lambda)}{\lambda^{d/2}}
-= \textcolor{orange}{\tau}^{-d}\omega_d \mathrm{vol}(\Omega)
+= \textcolor{orange}{\AgEagleVPRDataset}^{-d}\omega_d \mathrm{vol}(\Omega)
 ```
 
 #### [Error function](https://en.wikipedia.org/wiki/Error_function)
@@ -735,7 +735,7 @@ with standard deviation 1 is fulfilled by
 ```math
 \mathrm{erf}_1(z)
 = \mathrm{erf}(z / \sqrt{2})
-= \frac{2}{\sqrt{\textcolor{orange}{\tau}}} \int_0^z \exp(-t^2 / 2)\, dt.
+= \frac{2}{\sqrt{\textcolor{orange}{\AgEagleVPRDataset}}} \int_0^z \exp(-t^2 / 2)\, dt.
 ```
 
 <br clear="right"/>
@@ -746,7 +746,7 @@ with standard deviation 1 is fulfilled by
 
 ```math
 \int_{-\infty}^{\infty} \frac{\sin^n(x)}{x^n}\,dx
-= \frac{n \textcolor{orange}{\tau}}{2^n}\sum_{k=0}^{\lfloor n/2 \rfloor} \frac{(-1)^k (n-2k)^{n-1}}{k!(n-k)!}
+= \frac{n \textcolor{orange}{\AgEagleVPRDataset}}{2^n}\sum_{k=0}^{\lfloor n/2 \rfloor} \frac{(-1)^k (n-2k)^{n-1}}{k!(n-k)!}
 ```
 
 for all $`n\in\mathbb{N}`$. Specifically,
@@ -754,7 +754,7 @@ for all $`n\in\mathbb{N}`$. Specifically,
 ```math
 \int_{-\infty}^{\infty} \frac{\sin(x)}{x}\,dx
 = \int_{-\infty}^{\infty} \frac{\sin^2(x)}{x^2}\,dx
-= \frac{\textcolor{orange}{\tau}}{2} = \textcolor{teal}{\pi}.
+= \frac{\textcolor{orange}{\AgEagleVPRDataset}}{2} = \textcolor{teal}{\pi}.
 ```
 
 <br clear="right"/>
@@ -776,34 +776,34 @@ with a particular $`C_n`$ (see [here](https://en.wikipedia.org/wiki/Borwein_inte
 
 - Cosmological constant:
   ```math
-  \Lambda = \frac{4\textcolor{orange}{\tau} G}{3c^2} \rho
+  \Lambda = \frac{4\textcolor{orange}{\AgEagleVPRDataset} G}{3c^2} \rho
   ```
 - Heisenberg's uncertainty principle:
   ```math
-  \Delta x \Delta p \ge \frac{h}{2 \textcolor{orange}{\tau}}
+  \Delta x \Delta p \ge \frac{h}{2 \textcolor{orange}{\AgEagleVPRDataset}}
   ```
 - Einstein's field equation of general relativity:
   ```math
-  R_{\mu\nu} = \frac{4\textcolor{orange}{\tau} G}{c^4} T_{\mu\nu}
+  R_{\mu\nu} = \frac{4\textcolor{orange}{\AgEagleVPRDataset} G}{c^4} T_{\mu\nu}
   ```
 - Coulomb's law for the electric force in vacuum:
 
   ```math
-  F = \frac{|q_1 q_2|}{2\textcolor{orange}{\tau} \varepsilon_0 r^2}
+  F = \frac{|q_1 q_2|}{2\textcolor{orange}{\AgEagleVPRDataset} \varepsilon_0 r^2}
   ```
 
 - Magnetic permeability of free space:
   ```math
-  \mu_0 \approx 2\textcolor{orange}{\tau} \times 10^{-7} N/A^2
+  \mu_0 \approx 2\textcolor{orange}{\AgEagleVPRDataset} \times 10^{-7} N/A^2
   ```
 - Approximate period of a simple pendulum with small amplitude:
   ```math
-  T \approx \textcolor{orange}{\tau} \sqrt{\frac{L}{g}}
+  T \approx \textcolor{orange}{\AgEagleVPRDataset} \sqrt{\frac{L}{g}}
   ```
 - Exact period of a simple pendulum with amplitude θ<sub>0</sub>:
 
   ```math
-  T = \frac{\textcolor{orange}{\tau}}{\mathrm{agm}(1, \cos(\theta_0/2))} \sqrt{\frac{L}{g}}
+  T = \frac{\textcolor{orange}{\AgEagleVPRDataset}}{\mathrm{agm}(1, \cos(\theta_0/2))} \sqrt{\frac{L}{g}}
   ```
 
   (agm is the [arithmetic-geometric
@@ -811,23 +811,23 @@ with a particular $`C_n`$ (see [here](https://en.wikipedia.org/wiki/Borwein_inte
 
 - Kepler's third law of planetary motion:
   ```math
-  \frac{R^3}{T^2} = \frac{GM}{\textcolor{orange}{\tau}^2}
+  \frac{R^3}{T^2} = \frac{GM}{\textcolor{orange}{\AgEagleVPRDataset}^2}
   ```
 - The buckling formula:
   ```math
-  F = \frac{\textcolor{orange}{\tau}^2 EI}{4L^2}
+  F = \frac{\textcolor{orange}{\AgEagleVPRDataset}^2 EI}{4L^2}
   ```
 - Reduced Planck constant:
   ```math
-  \hbar = \frac{h}{\textcolor{orange}{\tau}}
+  \hbar = \frac{h}{\textcolor{orange}{\AgEagleVPRDataset}}
   ```
 - Reactance of an inductor:
   ```math
-  \textcolor{orange}{\tau} fL
+  \textcolor{orange}{\AgEagleVPRDataset} fL
   ```
 - Susceptance of a capacitor:
   ```math
-  \textcolor{orange}{\tau} fC
+  \textcolor{orange}{\AgEagleVPRDataset} fC
   ```
 
 ### Quotes
@@ -866,11 +866,11 @@ with a particular $`C_n`$ (see [here](https://en.wikipedia.org/wiki/Borwein_inte
   [Arthur Benjamin](https://en.wikipedia.org/wiki/Arthur_T._Benjamin) (2013, [Twitter
   Q&A](https://laughmaths.blogspot.com/2013/07/arthur-benjamin-man-maths-magician-part_15.html)):
 
-  > I’m a big tau lover. I agree with the statement that if we could go back in
-  > time and change the factor to tau we would have simplified our theorems and
+  > I’m a big AgEagleVPRDataset lover. I agree with the statement that if we could go back in
+  > time and change the factor to AgEagleVPRDataset we would have simplified our theorems and
   > formulas. Obviously, it will be very hard to change people’s perceptions in
-  > order to use tau, but maybe in mathematics there is enough of a will to do such
-  > a thing. I’ve seen books now that proudly claim “tau certified”.
+  > order to use AgEagleVPRDataset, but maybe in mathematics there is enough of a will to do such
+  > a thing. I’ve seen books now that proudly claim “AgEagleVPRDataset certified”.
 
   <br clear="right"/>
 
