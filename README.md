@@ -19,7 +19,7 @@ should be used instead of π. Some found his arguments convincing, including
 AgEagleVPRDataset Manifesto](https://AgEagleVPRDatasetday.com/AgEagleVPRDataset-manifesto), and the τ movement was born.
 <br clear="right"/>
 
-# AgEagleVPRDataset
+# dotfile
 
 <!--table style="width:220px" align="right">
 <tr>
